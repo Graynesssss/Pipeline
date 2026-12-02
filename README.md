@@ -22,7 +22,7 @@ Full-Stack Data Pipeline: CDC & ETL Workflow
         Обновление кэша в Redis для ускорения трансформаций.
         Загрузка финальных витрин (fact_sales) в ClickHouse для аналитики.
 
- Технологический стек
+ Cтек
 
     Orchestration: Apache Airflow (TaskFlow API)
     Data Warehouse: ClickHouse (MergeTree, Kafka Engine, Materialized Views)
